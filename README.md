@@ -1,1 +1,1 @@
-# placement-tracker-fullstack
+A Full Stack Placement Tracker web application built using Java, Spring Boot, React.js, and MySQL to help students manage job applications, explore opportunities, and track placement status with secure authentication and an interactive dashboard.
